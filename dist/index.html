@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shikhar — Himachal &amp; Uttarakhand Tours, Treks &amp; Expeditions</title>
+    <meta
+      name="description"
+      content="Himachal-based curated tour and travel packages across Himachal Pradesh and Uttarakhand. Book Spiti circuits, Manali retreats, Kedarnath yatras, Chopta treks, and Rishikesh camps."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/app.css" />
+  </head>
+  <body class="bg-[#0b1620] text-[#f2f6f9] antialiased selection:bg-[#f5a623]/30 selection:text-white">
+    <!-- Top Navigation -->
+    <header
+      id="site-header"
+      class="fixed top-0 inset-x-0 z-40 transition-all duration-300"
+    >
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 h-20 flex items-center justify-between">
+        <!-- Brand Lockup (left) -->
+        <a href="#hero" class="flex items-center gap-2.5 group focus:outline-none">
+          <span
+            id="brand-emblem"
+            class="w-8 h-8 rounded-full bg-[#1d2730] text-white flex items-center justify-center shadow-sm transition-colors duration-300"
+          >
+            <!-- Mountain dome with three wavy cutout lines -->
+            <svg viewBox="0 0 32 32" class="w-5 h-5" fill="none" aria-hidden="true">
+              <path
+                d="M16 4C9.925 4 5 8.925 5 15c0 .75.075 1.48.218 2.185 2.02-.63 3.79-.63 5.782 0 2 .63 3.99.63 6 0 2-.63 3.99-.63 6 0 1.47.46 2.81.57 4.02.27.32-.78.48-1.61.48-2.455C27 8.925 22.075 4 16 4Z"
+                fill="currentColor"
+              />
+              <path
+                d="M5.5 20.5c2-.75 3.75-.75 5.5 0 1.75.75 3.5.75 5.25 0 1.75-.75 3.5-.75 5.25 0 1.75.75 3.5.75 5.25 0"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path
+                d="M7 24.5c1.75-.65 3.35-.65 5 0 1.65.65 3.35.65 5 0 1.65-.65 3.35-.65 5 0 1.15.45 2.25.55 3.35.3"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span
+            id="brand-wordmark"
+            class="font-serif text-[23px] sm:text-[26px] tracking-tight font-medium text-[#1d2730] transition-colors duration-300"
+          >
+            Shikhar
+          </span>
+        </a>
+
+        <!-- Center Navigation Links (Desktop) -->
+        <nav
+          aria-label="Primary Navigation"
+          class="hidden lg:flex items-center gap-10 xl:gap-14"
+        >
+          <a
+            href="#destinations"
+            class="nav-link text-[12px] font-semibold tracking-[0.16em] uppercase text-[#1d2730]/90 hover:text-[#1d2730] transition-colors"
+          >
+            Destinations
+          </a>
+          <a
+            href="#packages"
+            class="nav-link text-[12px] font-semibold tracking-[0.16em] uppercase text-[#1d2730]/90 hover:text-[#1d2730] transition-colors"
+          >
+            Packages
+          </a>
+          <a
+            href="#experiences"
+            class="nav-link text-[12px] font-semibold tracking-[0.16em] uppercase text-[#1d2730]/90 hover:text-[#1d2730] transition-colors"
+          >
+            Experiences
+          </a>
+          <button
+            type="button"
+            id="open-my-bookings-nav"
+            class="nav-link text-[12px] font-semibold tracking-[0.16em] uppercase text-[#1d2730]/90 hover:text-[#1d2730] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
+          >
+            <span>My Trips</span>
+            <span
+              id="my-bookings-badge"
+              class="hidden px-1.5 py-0.5 text-[10px] rounded-full bg-[#d96b27] text-white font-bold leading-none"
+            >0</span>
+          </button>
+        </nav>
+
+        <!-- Right CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a
+            href="#packages"
+            class="hidden sm:inline-flex items-center justify-center rounded-full pill-ice-cta px-6 py-2.5 text-[11px] font-semibold tracking-[0.14em] uppercase text-[#1d2730]"
+          >
+            Discover Trips
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#1d2730]/90 text-white border border-white/20 backdrop-blur-md cursor-pointer"
+          >
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div
+      id="mobile-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile Navigation"
+      class="fixed inset-0 z-50 hidden"
+      aria-hidden="true"
+    >
+      <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-[#071018]/80 backdrop-blur-sm"></div>
+      <div class="relative ml-auto h-full w-full max-w-xs bg-[#0f1e2a] border-l border-white/15 p-6 flex flex-col justify-between shadow-2xl">
+        <div>
+          <div class="flex items-center justify-between pb-6 border-b border-white/10">
+            <span class="font-serif text-2xl text-white">Shikhar</span>
+            <button
+              type="button"
+              id="close-mobile-menu"
+              aria-label="Close navigation menu"
+              class="w-9 h-9 rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white/20 cursor-pointer"
+            >
+              ✕
+            </button>
+          </div>
+          <p class="mt-4 text-[11px] uppercase tracking-[0.18em] text-[#9eb2c2]">
+            Himachal &amp; Uttarakhand Expeditions
+          </p>
+          <div class="mt-6 flex flex-col gap-4">
+            <a href="#destinations" class="mobile-nav-link text-sm uppercase tracking-[0.16em] text-white/90 hover:text-white py-2 border-b border-white/5">Destinations</a>
+            <a href="#packages" class="mobile-nav-link text-sm uppercase tracking-[0.16em] text-white/90 hover:text-white py-2 border-b border-white/5">Tour Packages</a>
+            <a href="#experiences" class="mobile-nav-link text-sm uppercase tracking-[0.16em] text-white/90 hover:text-white py-2 border-b border-white/5">Experiences</a>
+            <a href="#reviews" class="mobile-nav-link text-sm uppercase tracking-[0.16em] text-white/90 hover:text-white py-2 border-b border-white/5">Traveler Stories</a>
+            <a href="#faq" class="mobile-nav-link text-sm uppercase tracking-[0.16em] text-white/90 hover:text-white py-2 border-b border-white/5">Travel FAQs</a>
+            <button
+              type="button"
+              id="open-my-bookings-mobile"
+              class="text-left text-sm uppercase tracking-[0.16em] text-[#f5a623] py-2 cursor-pointer"
+            >
+              My Reservations
+            </button>
+          </div>
+        </div>
+        <div class="space-y-3 pt-6 border-t border-white/10">
+          <button
+            type="button"
+            data-open-booking="spiti-circuit"
+            class="w-full rounded-full pill-ice-cta py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d2730] cursor-pointer"
+          >
+            Reserve a Trip Now
+          </button>
+          <p class="text-xs text-[#9eb2c2] text-center">
+            Manali HQ • +91 7860461223
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- HERO SECTION (Faithful to Dribbble Editorial Reference) -->
+      <section
+        id="hero"
+        class="relative min-h-[100svh] w-full overflow-hidden flex flex-col justify-between pt-24 pb-10 sm:pb-12 lg:pb-14"
+      >
+        <!-- Full-Bleed Mountaineer Background -->
+        <img
+          src="./images/hero-climber.jpg"
+          alt="Himalayan mountaineer ascending a snowy ridge in Himachal mist"
+          class="absolute inset-0 w-full h-full object-cover object-[38%_18%] sm:object-[38%_22%] scale-[1.01]"
+        />
+        <!-- Upper icy mist wash (ensures dark nav text readability on all viewports) -->
+        <div
+          class="absolute inset-x-0 top-0 h-44 pointer-events-none"
+          style="background: linear-gradient(180deg, rgba(226,236,244,0.88) 0%, rgba(226,236,244,0.45) 55%, rgba(226,236,244,0) 100%);"
+        ></div>
+        <!-- Diagonal Arctic Slate Gradient Overlay for Bottom/Right Readability -->
+        <div
+          class="absolute inset-0 pointer-events-none"
+          style="background: linear-gradient(155deg, rgba(220,230,238,0.08) 0%, rgba(18,33,45,0.28) 45%, rgba(11,22,32,0.86) 75%, rgba(11,22,32,0.97) 100%);"
+        ></div>
+
+        <!-- Hero Content Grid Container -->
+        <div class="relative z-10 mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-14 flex-1 flex flex-col justify-between">
+          <!-- Upper Hero Band: Play Trigger (Left) & Rating Stat (Right) -->
+          <div class="flex items-start justify-between pt-4 sm:pt-8 lg:pt-12 gap-4">
+            <!-- Upper-Left Video Story Trigger -->
+            <button
+              type="button"
+              id="open-story-modal"
+              class="group flex items-center gap-3.5 text-left focus:outline-none cursor-pointer"
+            >
+              <span class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#233747]/90 border border-white/25 text-white flex items-center justify-center shadow-lg group-hover:scale-105 group-hover:bg-[#1d2730] transition-all">
+                <svg class="w-4 h-4 translate-x-[1px]" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M6.3 3.7a1 1 0 0 1 1.5-.86l9.4 5.8a1 1 0 0 1 0 1.72l-9.4 5.8A1 1 0 0 1 6.3 15.3V3.7Z" />
+                </svg>
+              </span>
+              <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.08em] leading-[1.35] text-[#1d2730] drop-shadow-[0_1px_8px_rgba(255,255,255,0.65)]">
+                Your Journey,<br />
+                Thoughtfully<br />
+                Planned
+              </span>
+            </button>
+
+            <!-- Upper-Right Rating Stat -->
+            <a
+              href="#reviews"
+              class="text-right group focus:outline-none bg-[#12212d]/45 sm:bg-transparent backdrop-blur-sm sm:backdrop-blur-none px-3.5 py-2 sm:p-0 rounded-2xl border border-white/15 sm:border-0"
+            >
+              <div class="inline-flex items-start text-white font-normal text-3xl sm:text-4xl lg:text-[42px] leading-none tracking-tight">
+                <span>4.8/5</span>
+                <span class="text-[#f5a623] text-sm sm:text-base ml-0.5 -mt-0.5" aria-hidden="true">★</span>
+              </div>
+              <p class="mt-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] text-white/90 group-hover:text-white">
+                Average Rating
+              </p>
+              <p class="hidden sm:block text-[10px] tracking-[0.08em] uppercase text-[#c3cfd8]/80 mt-0.5">
+                2,400+ Indian Travelers
+              </p>
+            </a>
+          </div>
+
+          <!-- Middle Hero Band: Floating Glassmorphic Orb CTA -->
+          <div class="my-8 sm:my-6 lg:my-4 flex justify-end lg:pr-[16%]">
+            <a
+              href="#packages"
+              class="glass-orb-cta w-32 h-32 sm:w-36 sm:h-36 lg:w-40 lg:h-40 rounded-full flex flex-col items-center justify-center text-center text-white p-4 group"
+            >
+              <svg
+                class="w-4 h-4 mb-2 text-white/90 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+              </svg>
+              <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] leading-snug">
+                Explore<br />Adventures
+              </span>
+            </a>
+          </div>
+
+          <!-- Lower Hero Band: Stacked Category Pills (Left) + Monumental Serif Headline & Copy (Center-Right) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-end">
+            <!-- Bottom-Left Stacked Translucent Category Pills -->
+            <div class="lg:col-span-3 flex flex-row lg:flex-col flex-wrap gap-3 lg:pb-2">
+              <button
+                type="button"
+                data-hero-filter="Mountain Treks"
+                class="hero-outline-pill rounded-full px-5 py-2.5 text-[11px] font-medium uppercase tracking-[0.14em] text-white text-center lg:w-48 cursor-pointer"
+              >
+                Mountain Treks
+              </button>
+              <button
+                type="button"
+                data-hero-filter="Wild Camping"
+                class="hero-outline-pill rounded-full px-5 py-2.5 text-[11px] font-medium uppercase tracking-[0.14em] text-white text-center lg:w-48 cursor-pointer"
+              >
+                Wild Camping
+              </button>
+              <button
+                type="button"
+                data-hero-filter="Spiritual Yatra"
+                class="hero-outline-pill rounded-full px-5 py-2.5 text-[11px] font-medium uppercase tracking-[0.14em] text-white text-center lg:w-48 cursor-pointer sm:hidden lg:inline-flex lg:justify-center"
+              >
+                Sacred Yatras
+              </button>
+            </div>
+
+            <!-- Monumental Serif Headline & Description -->
+            <div class="lg:col-span-9">
+              <h1 class="font-serif uppercase text-[#f2f6f9] text-[2.75rem] sm:text-[4.25rem] lg:text-[5.25rem] xl:text-[6.1rem] leading-[0.95] tracking-[-0.015em] font-normal">
+                Explore<br />
+                Without Limits
+              </h1>
+              <div class="mt-5 sm:mt-6 flex flex-col sm:flex-row sm:items-end justify-between gap-5">
+                <p class="max-w-xl text-sm sm:text-[15px] leading-relaxed text-[#c3cfd8]">
+                  Discover hidden valleys, high alpine passes, and sacred rivers across
+                  <span class="text-white font-medium">Himachal Pradesh</span> and
+                  <span class="text-white font-medium">Uttarakhand</span>—with thoughtful itineraries
+                  built for Indian travelers around your dates, comfort, and budget.
+                </p>
+                <div class="flex items-center gap-3 sm:hidden">
+                  <a
+                    href="#packages"
+                    class="rounded-full pill-ice-cta px-6 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d2730]"
+                  >
+                    Discover Trips
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK TRIP FINDER BAR -->
+      <section class="relative z-20 mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 -mt-5 sm:-mt-7">
+        <form
+          id="quick-finder-form"
+          class="alpine-card rounded-3xl p-4 sm:p-5 lg:p-6 shadow-2xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3.5 items-end"
+        >
+          <div class="lg:col-span-4">
+            <label for="finder-search" class="block text-[10px] uppercase tracking-[0.16em] text-[#9eb2c2] font-semibold mb-1.5">
+              Destination or Package
+            </label>
+            <input
+              id="finder-search"
+              type="text"
+              placeholder="e.g. Spiti, Manali, Kedarnath, Rishikesh..."
+              class="w-full rounded-xl bg-[#0b1620]/90 border border-white/15 px-3.5 py-2.5 text-sm text-white placeholder-[#7f95a8] focus:outline-none focus:border-[#cbe0f0]"
+            />
+          </div>
+          <div class="lg:col-span-3">
+            <label for="finder-state" class="block text-[10px] uppercase tracking-[0.16em] text-[#9eb2c2] font-semibold mb-1.5">
+              Region
+            </label>
+            <select
+              id="finder-state"
+              class="w-full rounded-xl bg-[#0b1620]/90 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+            >
+              <option value="All">All Himachal &amp; Uttarakhand</option>
+              <option value="Himachal Pradesh">Himachal Pradesh</option>
+              <option value="Uttarakhand">Uttarakhand</option>
+            </select>
+          </div>
+          <div class="lg:col-span-3">
+            <label for="finder-hub" class="block text-[10px] uppercase tracking-[0.16em] text-[#9eb2c2] font-semibold mb-1.5">
+              Departure Hub
+            </label>
+            <select
+              id="finder-hub"
+              class="w-full rounded-xl bg-[#0b1620]/90 border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+            >
+              <option value="All">Any Departure Hub</option>
+              <option value="Delhi">Ex-Delhi (Volvo / SUV)</option>
+              <option value="Chandigarh">Ex-Chandigarh</option>
+              <option value="Haridwar">Ex-Haridwar / Rishikesh</option>
+              <option value="Dehradun">Ex-Dehradun</option>
+              <option value="Manali">Ex-Manali / Shimla</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <button
+              type="submit"
+              class="w-full rounded-xl pill-ice-cta py-2.5 px-5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d2730] cursor-pointer"
+            >
+              Find Trips
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- SIGNATURE DESTINATIONS ATLAS (HIMACHAL & UTTARAKHAND) -->
+      <section id="destinations" class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 pt-20 pb-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-[#f5a623] font-semibold">
+              Two Himalayan States, Endless Trails
+            </p>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-normal tracking-tight">
+              Iconic Destinations We Operate
+            </h2>
+            <p class="mt-3 max-w-2xl text-sm sm:text-base text-[#9eb2c2]">
+              From Himachal’s cold-desert monasteries and cedar valleys to Uttarakhand’s sacred rivers and snowy Garhwal peaks.
+            </p>
+          </div>
+          <!-- Region Switcher -->
+          <div class="inline-flex rounded-full bg-[#12212d] p-1 border border-white/10 self-start">
+            <button
+              type="button"
+              data-dest-state="All"
+              class="dest-tab active-tab rounded-full px-4 py-2 text-[11px] uppercase tracking-[0.12em] font-semibold transition-all cursor-pointer"
+            >
+              All
+            </button>
+            <button
+              type="button"
+              data-dest-state="Himachal Pradesh"
+              class="dest-tab rounded-full px-4 py-2 text-[11px] uppercase tracking-[0.12em] font-semibold transition-all cursor-pointer"
+            >
+              Himachal
+            </button>
+            <button
+              type="button"
+              data-dest-state="Uttarakhand"
+              class="dest-tab rounded-full px-4 py-2 text-[11px] uppercase tracking-[0.12em] font-semibold transition-all cursor-pointer"
+            >
+              Uttarakhand
+            </button>
+          </div>
+        </div>
+
+        <div id="destinations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- CURATED TOUR PACKAGES & BOOKING CATALOG -->
+      <section id="packages" class="relative py-20 border-t border-white/10 bg-gradient-to-b from-[#0b1620] via-[#0e1d2a] to-[#0b1620]">
+        <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.2em] text-[#cbe0f0] font-semibold">
+                Curated For Indian Travelers
+              </p>
+              <h2 class="mt-2 font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-normal">
+                Handcrafted Tour Packages
+              </h2>
+            </div>
+
+            <!-- Sort & Active Filter Reset -->
+            <div class="flex flex-wrap items-center gap-3">
+              <select
+                id="package-sort"
+                aria-label="Sort packages"
+                class="rounded-full bg-[#12212d] border border-white/15 px-4 py-2 text-xs text-white focus:outline-none focus:border-[#cbe0f0]"
+              >
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="duration-asc">Duration: Shortest First</option>
+              </select>
+              <button
+                type="button"
+                id="reset-filters-btn"
+                class="hidden rounded-full border border-[#f5a623]/50 px-4 py-2 text-xs text-[#f5a623] hover:bg-[#f5a623]/10 transition-colors cursor-pointer"
+              >
+                Reset Filters
+              </button>
+            </div>
+          </div>
+
+          <!-- Category Filter Pills & State Toggle -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-white/10">
+            <div id="category-pills" class="flex items-center gap-2.5 overflow-x-auto pb-2 sm:pb-0">
+              <!-- Populated by JS -->
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="text-[11px] uppercase tracking-[0.14em] text-[#7f95a8]">State:</span>
+              <div class="inline-flex rounded-full bg-[#12212d] p-1 border border-white/10">
+                <button type="button" data-pkg-state="All" class="pkg-state-btn rounded-full px-3 py-1 text-[11px] font-semibold cursor-pointer">All</button>
+                <button type="button" data-pkg-state="Himachal Pradesh" class="pkg-state-btn rounded-full px-3 py-1 text-[11px] font-semibold cursor-pointer">Himachal</button>
+                <button type="button" data-pkg-state="Uttarakhand" class="pkg-state-btn rounded-full px-3 py-1 text-[11px] font-semibold cursor-pointer">Uttarakhand</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Results Count -->
+          <div class="mt-6 mb-6 flex items-center justify-between text-xs text-[#9eb2c2]">
+            <p id="packages-count-label">Showing 10 packages</p>
+            <p class="hidden sm:block">All prices in INR (₹) per person • Instant seat reservation available</p>
+          </div>
+
+          <!-- Packages Grid -->
+          <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAVEL EXPERIENCES & STYLES -->
+      <section id="experiences" class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 py-20">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-[#f5a623] font-semibold">
+            Travel Your Way
+          </p>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-normal">
+            Four Ways To Experience The Peaks
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-[#9eb2c2]">
+            Whether you are chasing 14,000-ft snow passes with friends, planning a cozy family getaway, or taking elders on a peaceful yatra.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <button
+            type="button"
+            data-exp-filter="Mountain Treks"
+            class="alpine-card text-left rounded-3xl p-6 group cursor-pointer"
+          >
+            <div class="w-11 h-11 rounded-2xl bg-[#cbe0f0]/15 text-[#cbe0f0] flex items-center justify-center mb-5 group-hover:bg-[#cbe0f0] group-hover:text-[#12212d] transition-colors">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m3 20 6-11 4 6 3-4 5 9H3Z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl text-white">Mountain Treks</h3>
+            <p class="mt-2 text-xs leading-relaxed text-[#9eb2c2]">
+              NIM-certified guides for Hampta Pass, Triund, Chopta–Tungnath &amp; Valley of Flowers with full camp logistics.
+            </p>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] text-[#cbe0f0] font-semibold">
+              Explore Treks <span>↗</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            data-exp-filter="Wild Camping"
+            class="alpine-card text-left rounded-3xl p-6 group cursor-pointer"
+          >
+            <div class="w-11 h-11 rounded-2xl bg-[#d96b27]/20 text-[#f5a623] flex items-center justify-center mb-5 group-hover:bg-[#d96b27] group-hover:text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3 3 20h18L12 3Zm0 8v9" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl text-white">Wild Camping</h3>
+            <p class="mt-2 text-xs leading-relaxed text-[#9eb2c2]">
+              Glacial lakes at Chandratal, Kheerganga pine clearings, and luxury Swiss tents beside the Ganga in Rishikesh.
+            </p>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] text-[#f5a623] font-semibold">
+              Explore Camps <span>↗</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            data-exp-filter="Family & Honeymoon"
+            class="alpine-card text-left rounded-3xl p-6 group cursor-pointer"
+          >
+            <div class="w-11 h-11 rounded-2xl bg-emerald-400/15 text-emerald-300 flex items-center justify-center mb-5 group-hover:bg-emerald-300 group-hover:text-[#12212d] transition-colors">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl text-white">Boutique Escapes</h3>
+            <p class="mt-2 text-xs leading-relaxed text-[#9eb2c2]">
+              Heated timber chalets in Manali, snow cable-car rides in Auli, and heritage orchards in Shimla &amp; Sangla.
+            </p>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] text-emerald-300 font-semibold">
+              View Stays <span>↗</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            data-exp-filter="Spiritual Yatra"
+            class="alpine-card text-left rounded-3xl p-6 group cursor-pointer"
+          >
+            <div class="w-11 h-11 rounded-2xl bg-amber-300/15 text-amber-200 flex items-center justify-center mb-5 group-hover:bg-amber-200 group-hover:text-[#12212d] transition-colors">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.364 6.364-2.121-2.121M7.757 7.757 5.636 5.636m12.728 0-2.121 2.121M7.757 16.243l-2.121 2.121" />
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl text-white">Sacred Yatras</h3>
+            <p class="mt-2 text-xs leading-relaxed text-[#9eb2c2]">
+              Senior-friendly Kedarnath &amp; Badrinath Do Dham tours with verified clean stays, sattvic meals, and yatra permits.
+            </p>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] text-amber-200 font-semibold">
+              Plan Yatra <span>↗</span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- WHY HIMACHAL-BORN SHIKHAR + CUSTOM TRIP CTA -->
+      <section id="why-us" class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 py-12">
+        <div class="alpine-card rounded-[2rem] p-7 sm:p-10 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center overflow-hidden relative">
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-[11px] uppercase tracking-[0.16em] text-[#cbe0f0]">
+              Born in Old Manali • Operating Since 2018
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-normal leading-tight">
+              Local Mountain Hosts,<br class="hidden sm:block" /> Not Just An Aggregator.
+            </h2>
+            <p class="text-sm sm:text-base text-[#c3cfd8] max-w-2xl leading-relaxed">
+              Our drivers, trek leaders, and camp hosts live in Kullu, Spiti, Shimla, and Garhwal. When weather shifts on Kunzum La or Sonprayag, you have real local support on the ground—not a call center miles away.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="rounded-2xl bg-[#0b1620]/60 border border-white/10 p-4">
+                <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#f5a623]">01. Verified Fleet &amp; Permits</p>
+                <p class="mt-1.5 text-xs text-[#9eb2c2]">4×4 mountain cabs, oxygen cylinders on high passes, and pre-cleared Rohtang / Inner Line / Char Dham passes.</p>
+              </div>
+              <div class="rounded-2xl bg-[#0b1620]/60 border border-white/10 p-4">
+                <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[#cbe0f0]">02. Transparent INR Pricing</p>
+                <p class="mt-1.5 text-xs text-[#9eb2c2]">Upfront INR fares with zero surprise tolls, driver night charges, or hidden camp fees.</p>
+              </div>
+              <div class="rounded-2xl bg-[#0b1620]/60 border border-white/10 p-4">
+                <p class="text-xs font-semibold uppercase tracking-[0.12em] text-emerald-300">03. Pan-India Hub Pickups</p>
+                <p class="mt-1.5 text-xs text-[#9eb2c2]">Seamless coordination from Delhi, Chandigarh, Haridwar &amp; Dehradun for travelers flying in from Mumbai, Bengaluru &amp; beyond.</p>
+              </div>
+              <div class="rounded-2xl bg-[#0b1620]/60 border border-white/10 p-4">
+                <p class="text-xs font-semibold uppercase tracking-[0.12em] text-amber-200">04. Solo &amp; Family Safe</p>
+                <p class="mt-1.5 text-xs text-[#9eb2c2]">42% solo female participation on group treks and elder-paced itineraries for multi-generational family trips.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Custom Trip Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-[#0b1620]/90 border border-[#cbe0f0]/20 p-6 sm:p-8 space-y-5 shadow-xl">
+              <p class="text-[11px] uppercase tracking-[0.18em] text-[#cbe0f0] font-semibold">
+                Private Groups • Honeymoons • Corporate Offsites
+              </p>
+              <h3 class="font-serif text-2xl sm:text-3xl text-white">
+                Want a Custom Himachal or Uttarakhand Route?
+              </h3>
+              <p class="text-xs sm:text-sm text-[#9eb2c2] leading-relaxed">
+                Tell us your travel dates, group size, and favorite valleys—our Manali trip designers will customize stays, Innova Crystas, or bikes around you.
+              </p>
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button
+                  type="button"
+                  data-open-booking="custom"
+                  class="flex-1 rounded-full pill-ice-cta py-3 px-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d2730] cursor-pointer"
+                >
+                  Customize &amp; Reserve
+                </button>
+                <a
+                  href="#packages"
+                  class="rounded-full border border-white/25 py-3 px-5 text-xs font-semibold uppercase tracking-[0.14em] text-white text-center hover:bg-white/10 transition-colors"
+                >
+                  Browse All
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAVELER REVIEWS -->
+      <section id="reviews" class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 py-20">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-[#f5a623] font-semibold">
+              Verified Indian Travelers
+            </p>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl text-white font-normal">
+              Stories From The Trail
+            </h2>
+          </div>
+          <div class="flex items-center gap-4 rounded-2xl bg-[#12212d] border border-white/10 px-5 py-3 self-start">
+            <div class="text-2xl font-normal text-white">
+              4.8/5<span class="text-[#f5a623] text-sm ml-0.5 align-top">★</span>
+            </div>
+            <div class="text-xs text-[#9eb2c2] border-l border-white/15 pl-4">
+              Rated across 2,400+ completed<br />Himachal &amp; Uttarakhand trips
+            </div>
+          </div>
+        </div>
+
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- FAQ SECTION -->
+      <section id="faq" class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14 py-16 border-t border-white/10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4">
+            <p class="text-[11px] uppercase tracking-[0.2em] text-[#cbe0f0] font-semibold">
+              Before You Pack
+            </p>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl text-white font-normal">
+              Frequently Asked Questions
+            </h2>
+            <p class="mt-3 text-sm text-[#9eb2c2]">
+              Everything Indian travelers ask us about pickups, permits, weather, and trip reservations.
+            </p>
+          </div>
+          <div id="faq-list" class="lg:col-span-8 space-y-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 bg-[#081018] pt-14 pb-10">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-14">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+          <div class="lg:col-span-4 space-y-4">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-full bg-white text-[#12212d] flex items-center justify-center">
+                <svg viewBox="0 0 32 32" class="w-5 h-5" fill="none">
+                  <path d="M16 4C9.925 4 5 8.925 5 15c0 .75.075 1.48.218 2.185 2.02-.63 3.79-.63 5.782 0 2 .63 3.99.63 6 0 2-.63 3.99-.63 6 0 1.47.46 2.81.57 4.02.27.32-.78.48-1.61.48-2.455C27 8.925 22.075 4 16 4Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="font-serif text-2xl text-white">Shikhar</span>
+            </div>
+            <p class="text-xs leading-relaxed text-[#9eb2c2] max-w-sm">
+              Registered Himachal Pradesh Tourism &amp; Himalayan Expedition Operator crafting thoughtful mountain holidays, treks, and yatras across Himachal &amp; Uttarakhand.
+            </p>
+            <p class="text-xs text-[#cbe0f0]">
+              Manali HQ: Old Manali Club House Road, Dist. Kullu, HP 175131<br />
+              Uttarakhand Base: Tapovan Laxman Jhula, Rishikesh, UK 249192
+            </p>
+          </div>
+
+          <div class="lg:col-span-2 space-y-3">
+            <h3 class="text-[11px] uppercase tracking-[0.16em] text-white font-semibold">Himachal</h3>
+            <ul class="space-y-2 text-xs text-[#9eb2c2]">
+              <li><a href="#packages" data-quick-pkg="spiti-circuit" class="hover:text-white">Spiti &amp; Chandratal</a></li>
+              <li><a href="#packages" data-quick-pkg="manali-solang-escape" class="hover:text-white">Manali &amp; Atal Tunnel</a></li>
+              <li><a href="#packages" data-quick-pkg="hampta-pass-trek" class="hover:text-white">Hampta Pass Trek</a></li>
+              <li><a href="#packages" data-quick-pkg="kasol-kheerganga" class="hover:text-white">Kasol &amp; Kheerganga</a></li>
+              <li><a href="#packages" data-quick-pkg="triund-mcleodganj" class="hover:text-white">McLeodGanj &amp; Triund</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2 space-y-3">
+            <h3 class="text-[11px] uppercase tracking-[0.16em] text-white font-semibold">Uttarakhand</h3>
+            <ul class="space-y-2 text-xs text-[#9eb2c2]">
+              <li><a href="#packages" data-quick-pkg="kedarnath-badrinath-yatra" class="hover:text-white">Kedarnath &amp; Badrinath</a></li>
+              <li><a href="#packages" data-quick-pkg="chopta-tungnath-chandrashila" class="hover:text-white">Chopta &amp; Tungnath</a></li>
+              <li><a href="#packages" data-quick-pkg="rishikesh-ganga-adventure" class="hover:text-white">Rishikesh Rafting &amp; Camp</a></li>
+              <li><a href="#packages" data-quick-pkg="auli-joshimath-snow" class="hover:text-white">Auli Snow &amp; Ropeway</a></li>
+              <li><a href="#packages" data-quick-pkg="valley-of-flowers" class="hover:text-white">Valley of Flowers</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-4 space-y-3">
+            <h3 class="text-[11px] uppercase tracking-[0.16em] text-white font-semibold">Instant Trip Callback</h3>
+            <p class="text-xs text-[#9eb2c2]">Drop your email or phone for seasonal departure dates &amp; snow alerts.</p>
+            <form id="newsletter-form" class="flex gap-2">
+              <input
+                type="text"
+                required
+                placeholder="Phone (+91) or Email"
+                class="flex-1 rounded-full bg-[#12212d] border border-white/15 px-4 py-2.5 text-xs text-white placeholder-[#7f95a8] focus:outline-none focus:border-[#cbe0f0]"
+              />
+              <button
+                type="submit"
+                class="rounded-full pill-ice-cta px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#1d2730] cursor-pointer"
+              >
+                Request
+              </button>
+            </form>
+            <p id="newsletter-msg" class="hidden text-xs text-emerald-300"></p>
+            <p id="newsletter-error" class="hidden text-xs text-rose-300"></p>
+            <p class="text-[11px] text-[#7f95a8] pt-1">
+              Helpline (9 AM – 9 PM IST): +91 7860461223 • hello@shikhartrails.in
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#7f95a8]">
+          <p>© 2026 Shikhar Himalayan Expeditions Pvt. Ltd. All rights reserved.</p>
+          <p>HP Tourism Reg. No: HPT-KLU-2018-0942 • Prices shown in INR (₹)</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PACKAGE ITINERARY MODAL -->
+    <div id="itinerary-modal" role="dialog" aria-modal="true" aria-label="Package Itinerary" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
+      <div id="itinerary-backdrop" class="absolute inset-0 bg-[#050c12]/85 backdrop-blur-md"></div>
+      <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#0e1d2a] border border-white/15 shadow-2xl">
+        <div id="itinerary-content">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE RESERVATION & BOOKING MODAL -->
+    <div id="booking-modal" role="dialog" aria-modal="true" aria-label="Trip Reservation" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6">
+      <div id="booking-backdrop" class="absolute inset-0 bg-[#050c12]/85 backdrop-blur-md"></div>
+      <div class="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-3xl bg-[#0e1d2a] border border-[#cbe0f0]/20 shadow-2xl">
+        <div class="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-[#0e1d2a]/95 backdrop-blur-md border-b border-white/10">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.18em] text-[#f5a623] font-semibold">Instant Trip Reservation</p>
+            <h3 class="font-serif text-xl sm:text-2xl text-white">Reserve Your Himalayan Journey</h3>
+          </div>
+          <button
+            type="button"
+            id="close-booking-modal"
+            aria-label="Close booking modal"
+            class="w-9 h-9 rounded-full bg-white/10 text-white hover:bg-white/20 flex items-center justify-center cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div id="booking-form-wrapper" class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Left Form -->
+          <form id="booking-form" class="lg:col-span-7 space-y-5">
+            <div>
+              <label for="book-package" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                Select Tour Package
+              </label>
+              <select
+                id="book-package"
+                class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+              >
+                <!-- Options populated by JS -->
+              </select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="book-date" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Preferred Start Date
+                </label>
+                <input
+                  id="book-date"
+                  type="date"
+                  required
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+              <div>
+                <label for="book-hub" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Pickup / Departure City
+                </label>
+                <select
+                  id="book-hub"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                >
+                  <option value="Delhi (ISBT / Airport)">Delhi (ISBT / Airport)</option>
+                  <option value="Chandigarh">Chandigarh</option>
+                  <option value="Shimla">Shimla</option>
+                  <option value="Manali">Manali</option>
+                  <option value="Haridwar / Rishikesh">Haridwar / Rishikesh</option>
+                  <option value="Dehradun Airport">Dehradun Airport</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+              <div>
+                <label for="book-adults" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Adults (12+)
+                </label>
+                <input
+                  id="book-adults"
+                  type="number"
+                  min="1"
+                  max="20"
+                  value="2"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+              <div>
+                <label for="book-children" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Children (5–11)
+                </label>
+                <input
+                  id="book-children"
+                  type="number"
+                  min="0"
+                  max="10"
+                  value="0"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+              <div class="col-span-2 sm:col-span-1">
+                <label for="book-tier" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Stay Comfort Tier
+                </label>
+                <select
+                  id="book-tier"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                >
+                  <option value="standard">Standard Alpine</option>
+                  <option value="boutique">Boutique Chalet (+₹2,500/p)</option>
+                  <option value="luxury">Luxury Resort (+₹5,500/p)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-2">
+                Optional Himalayan Add-Ons
+              </span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                <label class="flex items-center gap-2.5 rounded-xl bg-[#09131c] border border-white/10 px-3.5 py-2.5 cursor-pointer hover:border-white/25">
+                  <input type="checkbox" class="addon-check accent-[#f5a623]" value="innova" data-price="4500" data-per="trip" />
+                  <span>Private Innova Upgrade (+₹4,500/trip)</span>
+                </label>
+                <label class="flex items-center gap-2.5 rounded-xl bg-[#09131c] border border-white/10 px-3.5 py-2.5 cursor-pointer hover:border-white/25">
+                  <input type="checkbox" class="addon-check accent-[#f5a623]" value="adventure" data-price="1800" data-per="person" />
+                  <span>Paragliding / Rafting Pass (+₹1,800/p)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-white/10">
+              <div>
+                <label for="book-name" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Lead Traveler Name
+                </label>
+                <input
+                  id="book-name"
+                  type="text"
+                  required
+                  placeholder="e.g. Aarav Verma"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+              <div>
+                <label for="book-phone" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  WhatsApp / Mobile (+91)
+                </label>
+                <input
+                  id="book-phone"
+                  type="tel"
+                  required
+                  placeholder="+91 98XXX XXXXX"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="book-email" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Email Address
+                </label>
+                <input
+                  id="book-email"
+                  type="email"
+                  required
+                  placeholder="you@example.com"
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+              <div>
+                <label for="book-notes" class="block text-[11px] uppercase tracking-[0.14em] text-[#9eb2c2] font-semibold mb-1.5">
+                  Special Requests (Optional)
+                </label>
+                <input
+                  id="book-notes"
+                  type="text"
+                  placeholder="Jain meals, honeymoon decor, senior care..."
+                  class="w-full rounded-xl bg-[#09131c] border border-white/15 px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#cbe0f0]"
+                />
+              </div>
+            </div>
+
+            <p id="booking-error" class="hidden rounded-xl bg-rose-500/15 border border-rose-400/30 px-4 py-2.5 text-xs text-rose-200"></p>
+
+            <button
+              id="book-submit-btn"
+              type="submit"
+              class="w-full rounded-full pill-ice-cta py-3.5 px-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d2730] cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            >
+              Confirm Reservation &amp; Lock Seats
+            </button>
+          </form>
+
+          <!-- Right Live Fare Breakdown -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-[#09131c] border border-white/10 p-6 space-y-4 sticky top-24">
+              <div id="fare-pkg-preview" class="flex items-center gap-3 pb-4 border-b border-white/10">
+                <!-- Populated by JS -->
+              </div>
+
+              <div class="space-y-2.5 text-xs text-[#c3cfd8]" id="fare-breakdown">
+                <!-- Populated by JS -->
+              </div>
+
+              <p class="pt-3 border-t border-white/10 text-[11px] text-[#7f95a8] leading-relaxed">
+                Free date rescheduling up to 10 days before departure. Instant voucher issued upon confirmation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Confirmation View (Hidden until submit) -->
+        <div id="booking-confirmation" class="hidden p-8 sm:p-10 text-center max-w-xl mx-auto space-y-5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- MY RESERVATIONS DRAWER -->
+    <div id="my-bookings-modal" role="dialog" aria-modal="true" aria-label="My Reservations" class="fixed inset-0 z-50 hidden">
+      <div id="my-bookings-backdrop" class="absolute inset-0 bg-[#050c12]/80 backdrop-blur-sm"></div>
+      <div class="relative ml-auto h-full w-full max-w-md bg-[#0e1d2a] border-l border-white/15 p-6 flex flex-col shadow-2xl">
+        <div class="flex items-center justify-between pb-4 border-b border-white/10">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.18em] text-[#f5a623] font-semibold">Saved Vouchers</p>
+            <h3 class="font-serif text-2xl text-white">My Reservations</h3>
+          </div>
+          <button
+            type="button"
+            id="close-my-bookings"
+            class="w-9 h-9 rounded-full bg-white/10 text-white hover:bg-white/20 flex items-center justify-center cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+        <div id="my-bookings-list" class="flex-1 overflow-y-auto py-5 space-y-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPEDITION FILM / STORY MODAL (Triggered by Hero Play Button) -->
+    <div id="story-modal" role="dialog" aria-modal="true" aria-label="Shikhar Field Dispatch" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+      <div id="story-backdrop" class="absolute inset-0 bg-[#050c12]/85 backdrop-blur-md"></div>
+      <div class="relative w-full max-w-2xl rounded-3xl bg-[#0e1d2a] border border-white/15 overflow-hidden shadow-2xl">
+        <div class="relative h-64 sm:h-80">
+          <img src="./images/himalayan-camp.jpg" alt="Chandratal alpine camp" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#0e1d2a] via-[#0e1d2a]/30 to-transparent"></div>
+          <button
+            type="button"
+            id="close-story-modal"
+            class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/50 text-white hover:bg-black/75 flex items-center justify-center cursor-pointer"
+          >
+            ✕
+          </button>
+          <div class="absolute bottom-5 left-6 right-6">
+            <span class="text-[10px] uppercase tracking-[0.18em] text-[#f5a623] font-semibold">
+              Shikhar Field Dispatch • Himachal &amp; Uttarakhand
+            </span>
+            <h3 class="mt-1 font-serif text-2xl sm:text-3xl text-white">
+              Your Journey, Thoughtfully Planned
+            </h3>
+          </div>
+        </div>
+        <div class="p-6 sm:p-7 space-y-4">
+          <p class="text-sm text-[#c3cfd8] leading-relaxed">
+            Every Shikhar route is scouted in person by our Manali and Rishikesh mountain captains—combining safe acclimatization pacing, warm hospitality in family-run alpine stays, and small-batch treks that leave zero trace.
+          </p>
+          <div class="grid grid-cols-3 gap-3 text-center pt-2">
+            <div class="rounded-2xl bg-white/5 p-3">
+              <p class="font-serif text-xl text-white">18+</p>
+              <p class="text-[10px] uppercase tracking-[0.12em] text-[#9eb2c2]">Himalayan Valleys</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 p-3">
+              <p class="font-serif text-xl text-white">4.8★</p>
+              <p class="text-[10px] uppercase tracking-[0.12em] text-[#9eb2c2]">Traveler Rating</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 p-3">
+              <p class="font-serif text-xl text-white">24×7</p>
+              <p class="text-[10px] uppercase tracking-[0.12em] text-[#9eb2c2]">On-Ground Support</p>
+            </div>
+          </div>
+          <div class="pt-2 flex justify-end gap-3">
+            <button
+              type="button"
+              id="story-explore-btn"
+              class="rounded-full pill-ice-cta px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d2730] cursor-pointer"
+            >
+              Explore Packages
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="./assets/app.js"></script>
+  </body>
+</html>

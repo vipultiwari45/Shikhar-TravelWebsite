@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-slate-arctic: #12212d;
+  --color-slate-deep: #0b1620;
+  --color-slate-mist: #1d2730;
+  --color-glacial-ice: #dce6ee;
+  --color-glacial-highlight: #cbe0f0;
+  --color-amber-peak: #f5a623;
+  --color-helmet-orange: #d96b27;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b1620;
+    color: #f2f6f9;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Signature Dribbble-inspired icy-pill button */
+.pill-ice-cta {
+  background: linear-gradient(180deg, #cbe0f0 0%, #f5f9fc 32%, #ffffff 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    0 10px 28px -6px rgba(10, 22, 34, 0.35);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.pill-ice-cta:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 1),
+    0 14px 34px -6px rgba(10, 22, 34, 0.45);
+}
+
+/* Floating glassmorphic orb CTA from reference */
+.glass-orb-cta {
+  background: radial-gradient(
+    circle at 50% 10%,
+    rgba(162, 204, 240, 0.78) 0%,
+    rgba(88, 128, 162, 0.46) 44%,
+    rgba(28, 51, 70, 0.76) 100%
+  );
+  border: 1px solid rgba(203, 224, 240, 0.38);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 2px 14px rgba(220, 236, 250, 0.35),
+    0 20px 44px rgba(5, 12, 20, 0.45);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.glass-orb-cta:hover {
+  transform: scale(1.05) translateY(-2px);
+  box-shadow:
+    inset 0 2px 18px rgba(230, 244, 255, 0.55),
+    0 24px 52px rgba(5, 12, 20, 0.6);
+}
+
+/* Translucent hero category pills */
+.hero-outline-pill {
+  background: rgba(11, 22, 32, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.25s ease;
+}
+
+@media (min-width: 1024px) {
+  .hero-outline-pill {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.hero-outline-pill:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.85);
+  transform: translateX(3px);
+}
+
+/* Editorial card surface */
+.alpine-card {
+  background: linear-gradient(160deg, rgba(28, 47, 64, 0.85) 0%, rgba(13, 25, 36, 0.94) 100%);
+  border: 1px solid rgba(203, 224, 240, 0.14);
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.alpine-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(203, 224, 240, 0.35);
+  box-shadow: 0 24px 48px -16px rgba(0, 0, 0, 0.6);
+}
+
+/* Diagonal mist hero vignette fallback/enhancer */
+.hero-diagonal-overlay {
+  background:
+    linear-gradient(
+      142deg,
+      rgba(220, 230, 238, 0.22) 0%,
+      rgba(220, 230, 238, 0.06) 36%,
+      rgba(18, 33, 45, 0.62) 60%,
+      rgba(11, 22, 32, 0.94) 100%
+    );
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1620;
+}
+::-webkit-scrollbar-thumb {
+  background: #284054;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d5d77;
+}
